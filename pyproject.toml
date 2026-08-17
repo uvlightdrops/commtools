@@ -1,0 +1,27 @@
+[project]
+name = "shiftplan-cli"
+version = "0.1.0"
+description = "Command-line tool for generating constrained shift schedules."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "ortools>=9.14.6206",
+    "pydantic>=2.11.7",
+    "pyyaml>=6.0.2",
+    "rich>=14.1.0",
+    "typer>=0.16.0",
+    "pandas>=2.2.3",
+    "streamlit>=1.41.0",
+    "flask>=3.1.0",
+    "openpyxl>=3.1.5",
+]
+
+[project.scripts]
+shiftplan = "shiftplan.cli:run"
+
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["shiftplan*"]
